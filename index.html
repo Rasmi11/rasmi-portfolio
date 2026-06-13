@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasmi — Web & AI Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cursor-glow"></div>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">&lt;Rasmi /&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#work" class="nav-link">أعمالي</a></li>
+                <li><a href="#services" class="nav-link">خدماتي</a></li>
+                <li><a href="#about" class="nav-link">عنّي</a></li>
+                <li><a href="#contact" class="nav-cta">ابدأ مشروعك</a></li>
+            </ul>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape s1"></div>
+            <div class="shape s2"></div>
+            <div class="shape s3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    متاح لمشاريع جديدة
+                </div>
+                <h1>
+                    <span class="gradient-text">مواقع ذكية</span>
+                    <br>
+                    تبني وتنمي
+                    <span class="gradient-text">علامتك</span>
+                </h1>
+                <p class="hero-desc">مطور ويب ومهندس ذكاء اصطناعي — أحول فكرتك إلى منصة رقمية متكاملة بخبرة في React, Node.js, AI Chatbots.</p>
+                <div class="hero-actions">
+                    <a href="#work" class="btn-primary">استعرض أعمالي</a>
+                    <a href="#contact" class="btn-outline">تواصل معي</a>
+                </div>
+                <div class="hero-metrics">
+                    <div class="metric">
+                        <span class="metric-num" data-target="20">0</span>
+                        <span class="metric-label">+ مشروع</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-num" data-target="15">0</span>
+                        <span class="metric-label">+ عميل</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-num" data-target="100">0</span>
+                        <span class="metric-label">% التزام</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-title">portfolio.js</span>
+                    </div>
+                    <div class="code-body">
+                        <pre><span class="kw">const</span> <span class="fn">Rasmi</span> = {
+    <span class="key">title</span>: <span class="str">"Web & AI Developer"</span>,
+    <span class="key">location</span>: <span class="str">"KSA · EU"</span>,
+    <span class="key">skills</span>: [<span class="str">"React"</span>, <span class="str">"Node.js"</span>, <span class="str">"AI"</span>],
+    <span class="key">available</span>: <span class="bool">true</span>,
+    <span class="key">code</span>: <span class="fn">()</span> => <span class="str">"✨"</span>
+};</pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">الخدمات</h2>
+            <div class="services-grid">
+                <div class="service-card" style="--hue: 160">
+                    <div class="service-glow"></div>
+                    <div class="service-number">01</div>
+                    <h3>مواقع متكاملة</h3>
+                    <p>شركات، عيادات، متاجر — بتصميم يعكس هويتك ويتوافق مع جميع الأجهزة.</p>
+                </div>
+                <div class="service-card" style="--hue: 220">
+                    <div class="service-glow"></div>
+                    <div class="service-number">02</div>
+                    <h3>AI Chatbots</h3>
+                    <p>وكلاء أذكياء يخدمون عملائك 24/7 — حجوزات، مبيعات، واستفسارات.</p>
+                </div>
+                <div class="service-card" style="--hue: 280">
+                    <div class="service-glow"></div>
+                    <div class="service-number">03</div>
+                    <h3>لوحات تحكم</h3>
+                    <p>أنظمة إدارة متطورة مع تحليلات، رسوم بيانية، وصلاحيات دقيقة.</p>
+                </div>
+                <div class="service-card" style="--hue: 340">
+                    <div class="service-glow"></div>
+                    <div class="service-number">04</div>
+                    <h3>SaaS & APIs</h3>
+                    <p>منصات سحابية وواجهات برمجية مصممة للتوسع والموثوقية العالية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="work">
+        <div class="container">
+            <h2 class="section-title">أعمال مختارة</h2>
+            <div class="work-grid">
+                <div class="work-card">
+                    <div class="work-card-bg" style="background: linear-gradient(135deg, #0D7C66, #1ABC9C);"></div>
+                    <div class="work-content">
+                        <span class="work-cat">AI</span>
+                        <h3>AI Chatbot</h3>
+                        <p>مساعد ذكي متعدد الوكلاء بـ 3 لغات</p>
+                        <div class="work-stack">
+                            <span>OpenAI</span><span>JS</span>
+                        </div>
+                        <a href="https://rasmi11.github.io/ai-chatbot/" class="work-link">عرض ←</a>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-card-bg" style="background: linear-gradient(135deg, #6C5CE7, #A29BFE);"></div>
+                    <div class="work-content">
+                        <span class="work-cat">Web + AI</span>
+                        <h3>HealthCare Plus</h3>
+                        <p>موقع عيادة طبية متكامل مع شات ذكي</p>
+                        <div class="work-stack">
+                            <span>HTML/CSS</span><span>AI</span><span>RTL</span>
+                        </div>
+                        <a href="https://rasmi11.github.io/healthcare-plus/" class="work-link">عرض ←</a>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-card-bg" style="background: linear-gradient(135deg, #E17055, #FDCB6E);"></div>
+                    <div class="work-content">
+                        <span class="work-cat">Dashboard</span>
+                        <h3>Admin Panel</h3>
+                        <p>لوحة تحكم مع رسوم وطلبات حية</p>
+                        <div class="work-stack">
+                            <span>Chart.js</span><span>RTL</span>
+                        </div>
+                        <a href="https://rasmi11.github.io/admin-dashboard/" class="work-link">عرض ←</a>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-card-bg" style="background: linear-gradient(135deg, #0984E3, #74B9FF);"></div>
+                    <div class="work-content">
+                        <span class="work-cat">SaaS</span>
+                        <h3>CloudPro</h3>
+                        <p>صفحة تسويقية لمنصة سحابية</p>
+                        <div class="work-stack">
+                            <span>UI/UX</span><span>Pricing</span>
+                        </div>
+                        <a href="https://rasmi11.github.io/saas-landing/" class="work-link">عرض ←</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-card">
+                    <h2>👨‍💻 عنّي</h2>
+                    <p>مطور ويب ومتحمس للذكاء الاصطناعي. أشتغل مع شركات من السعودية، الإمارات، هولندا، وأوروبا.</p>
+                    <p>أؤمن إن الموقع الناجح = <strong>تصميم أنيق + كود نظيف + تجربة مستخدم سلسة</strong>.</p>
+                    <div class="about-tags">
+                        <span>HTML/CSS</span><span>JavaScript</span><span>React</span>
+                        <span>Node.js</span><span>AI Chatbots</span><span>OpenAI</span>
+                        <span>UI/UX</span><span>RTL</span><span>Git</span>
+                    </div>
+                </div>
+                <div class="about-card work-together">
+                    <h2>🤝 نشتغل معاً؟</h2>
+                    <p>عندك فكرة مشروع؟ خلينا نحولها لواقع رقمي.</p>
+                    <div class="contact-channels">
+                        <a href="mailto:rasmi@email.com" class="channel">📧 rasmi@email.com</a>
+                        <a href="https://github.com/Rasmi11" class="channel">🐙 github.com/Rasmi11</a>
+                        <a href="#" class="channel">💼 LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta">
+        <div class="container">
+            <div class="cta-card">
+                <h2>جاهز تطلق مشروعك؟ 🚀</h2>
+                <p>ارسل لي فكرة مشروعك وأعطيك عرض سعر خلال 24 ساعة.</p>
+                <form class="cta-form" id="contactForm">
+                    <div class="input-row">
+                        <input type="text" placeholder="اسمك" required>
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                    </div>
+                    <textarea rows="3" placeholder="اشرح فكرة مشروعك..." required></textarea>
+                    <button type="submit" class="btn-primary">أرسل طلبك</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-logo">&lt;Rasmi /&gt;</div>
+                <div class="footer-links">
+                    <a href="#work">أعمالي</a>
+                    <a href="#services">خدماتي</a>
+                    <a href="#about">عنّي</a>
+                </div>
+                <p>© 2026 Rasmi — السعودية · هولندا · عن بُعد</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
